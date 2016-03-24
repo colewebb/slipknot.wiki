@@ -30,13 +30,7 @@ That's pretty much the basics right there. The databases can be as simple or as 
 
 Beginning with v1.9, you can set shortcuts to other databases. To do this, add a new equivalence that points to a file ending in `.db`. Then, when you type in the key of the database, it will switch into that database (assuming it exists).
 
-The following commands are built in:
 
-- `x`,`exit`,`close`: These are fairly self-explanatory. They all do the same thing: they close the program.
-- `c`,`clear`: This is a Slipknot reset. It was originally meant to function like the `bash` command `clear`, but it came out a little differently than I meant.
-- `d`,`def`,`default`: This boots you back to the default database, what ever that is, assuming you changed the current database.
-- `help`: Opens the current database in `nano` so you can find the command you are looking for. A more elegant solution is in the works.
-- `edit-db`: Edits the current database in Gedit.
 
 ## when things go south
 
@@ -44,18 +38,12 @@ If something breaks, **let me know**. File a bug report or tweet me about it or 
 
 I am aware of the bug that prevents `cd` from working. I have a fix in the works, but it's not here yet. My apologies.
 
-## reserved words
+## writing databases
 
-The following words are reserved:
+There are three kinds of database entries:
 
-- `x`
-- `exit`
-- `close`
-- `clear`
-- `default`
-- `def`
-- `d`
-- `help`
-- `edit-db`
+1. Internal Commands
+2. External Commands
+3. Database Links
 
-You can make entries in databases that have these names, they just won't ever do anything.
+I'll go over making
