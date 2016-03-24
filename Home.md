@@ -8,10 +8,10 @@ Slipknot is a very basic script that allows for command line aliasing. The codeb
 
 Slipknot depends on the following software:
 
-- Python 2.7, with the standard libraries `os` and `subprocess`.
+- `python2.7`, with the standard libraries `os` and `subprocess`.
 - `xfce4-terminal`, the standard terminal emulator for XFCE.
 - `nano`
-- Gedit
+- `gedit`
 
 ## installing
 
@@ -48,12 +48,14 @@ I am aware of the bug that prevents `cd` from working. I have a fix in the works
 
 The following words are reserved:
 
-`x`
-`exit`
-`close`
-`clear`
-`default`
-`def`
-`d`
-`help`
-`edit-db`
+- `x`
+- `exit`
+- `close`
+- `clear`
+- `default`
+- `def`
+- `d`
+- `help`
+- `edit-db`
+
+You can make entries in databases that have these names, they just won't ever do anything.
