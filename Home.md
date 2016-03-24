@@ -46,4 +46,26 @@ There are three kinds of database entries:
 2. External Commands
 3. Database Links
 
-I'll go over making
+I'll go over making each kind of entry.
+
+### internal commands
+
+There are five internal commands. They are:
+
+1. `exit`. This closes Slipknot. Nothing fancy.
+2. `reset`. This restarts Slipknot, resetting the current database and clearing the terminal off if things get messy.
+3. `default`. This returns the current database to the default, default.db.
+4. `help`. This opens the current database in nano so you can find the command you're looking for.
+5. `edit-db`. This opens the current database in gedit so you can tweak stuff.
+
+To use the internal commands, just set a key equal to one of these five commands, like this: `x = exit`. If they interfere with a program you have on your computer, let me know.
+
+### external commands
+
+External commands make up the bulk of most my personal databases. They follow the same syntax as internal commands, except that you can make one of your keys point to pretty much any command on your computer. For instance, if I wanted to start Firefox every time I typed ff, I would add an entry that looks like `ff = firefox`.
+
+### database links
+
+Database links are written the same way as external or internal commands, except that they point to `.db` files. Typing the key of the file switches you into that database, letting you use whatever keys are stored there (even if they mean something different in your default database). Here's an example: `ff = /home/user/scripts/slipknot/ff.db`.
+
+Note: **you have to use absolute paths**. Shortcuts like `.`, `..`, `~`, `?`, and `*` don't work yet.
